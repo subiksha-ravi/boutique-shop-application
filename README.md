@@ -1,16 +1,63 @@
-# React + Vite
+# Boutique Shop Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and elegant online boutique shopping application built using **React and Vite**.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Boutique Shop Application is a fashion e-commerce website designed to provide a simple and user-friendly shopping experience. Customers can explore different fashion categories and view product images, prices, and descriptions.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Browse different fashion collections.
+- Sarees, Kurtis, Western Wear, and Party Wear categories.
+- View product images, prices, and descriptions.
+- Admin section to add and manage products.
+- Simple and elegant user interface.
+- Responsive website design.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript
+- HTML
+- CSS
+- Bootstrap
+- Vite
+
+## Project Structure
+
+- `src` – Application source code.
+- `public` – Product images and public assets.
+- `package.json` – Project dependencies and scripts.
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   `git clone https://github.com/subiksha-ravi/boutique-shop-application.git`
+
+2. Open the project folder:
+
+   `cd boutique-shop-application`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the local URL displayed in your terminal.
+
+## Developer
+
+**Subiksha R.**
+
+B.Voc Information Technology
+
+GitHub: https://github.com/subiksha-ravi
+
+---
+
+*Thank you for visiting my project!*

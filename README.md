@@ -15,6 +15,38 @@ Boutique Shop Application is a fashion e-commerce website designed to provide a 
 - Simple and elegant user interface.
 - Responsive website design.
 
+## Screenshots
+
+### 1. Home Page
+![Home Page](screenshots/home.png)
+
+### 2. Admin Login
+![Admin Login](screenshots/login.png)
+
+### 3. Admin Dashboard
+![Admin Dashboard](screenshots/dashboard.png)
+
+### 4. Products Page
+![Products Page](screenshots/products.png)
+
+### 5. Product Details
+![Product Details](screenshots/product-details.png)
+
+### 6. Cart Page
+![Cart Page](screenshots/cart.png)
+
+### 7. Orders Page
+![Orders Page](screenshots/orders.png)
+
+### 8. Reviews Page
+![Reviews Page](screenshots/review.png)
+
+### 9. Contact Page
+![Contact Page](screenshots/contact.png)
+
+### 10. FAQ Page
+![FAQ Page](screenshots/faq.png)
+
 ## Technologies Used
 
 - React.js
